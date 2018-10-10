@@ -22,17 +22,17 @@ Horn Ambassadors are professionals and intellectuals who are not developers but 
 We do not have founders. We are a group of developers who met to increase our cooperation and learning. However, we have a chairing committee whose rule is to set and protect the goals of our community.
 
 ## Chairing Committee Selection
-a chainring committee member has to be among the top contributing members. A contribution is further defined by the HornHero section (see below) 
+a chairing committee member has to be among the top contributing members. A contribution is further defined by the HornHero section (see below) 
 
 ## Horn Advocates
 
-Horn Advocate is a designated member of a city and university who takes the initiatives of inviting new members to our community.
+A Horn Advocate is a designated member of a city and university who takes the initiatives of inviting new members to our community.
 
 ### Examples:
 
-- Addis Ababa Professioal Horn Advocate
-- UK Professioal Horn Advocate
-- Moqdisho Professioal Horn Advocate
+- Addis Ababa Professional Horn Advocate
+- UK Professional Horn Advocate
+- Moqdisho Professional Horn Advocate
 - Khartoum University Horn Advocate
 etc....
 
