@@ -4,6 +4,7 @@ A global software developer community, based in the Horn of Africa and its diasp
 
 ## Our goals
 1- Maintain a network for active software developers
+
 2- Participate in a set of activities that advance the careers of software developers.
 
 ## Scope
