@@ -4,8 +4,10 @@ A global software developer community, based in the Horn of Africa and its diasp
 
 ## Our goals
 1- Maintain a network for active software developers
-
 2- Participate in a set of activities that advance the careers of software developers.
+
+## Scope
+While our network welcomes discussions on any topic, our scope is limited to only what contributes to the software development profession. Therefore, we are not actively involved in launching standups, seeking funds and similar activities. 
 
 ## Membership
 
@@ -34,7 +36,7 @@ A Horn Advocate is a designated member of a city and university who takes the in
 - UK Professional Horn Advocate
 - Moqdisho Professional Horn Advocate
 - Khartoum University Horn Advocate
-etc....
+- etc....
 
 ## Preferred Stack/Technology
 
