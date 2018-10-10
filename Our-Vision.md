@@ -1,31 +1,32 @@
 ## About us
 
-A global software developer community-based in the Horn of Africa and its diaspora.
+A global software developer community, based in the Horn of Africa and its diaspora.
 
 ## Our goals
 1- Maintain a network for active software developers
 
-2- Participate in a set of activities that advance our careers as software developers.
+2- Participate in a set of activities that advance the careers of software developers.
 
 ## Membership
 
 Any active developer who is one of the following:
-- studied or studying computer science or related degree
-- has equivalent professional experience 
+- studied or studying computer science or related degrees
+- has an equivalent professional experience 
 - wants to pursue a career as a software developer
 
 ## Horn Ambassadors
 
-Horn Ambassadors are professionals and intellectuals who are not developers but like our activities and want to keep a close link with our members.
+Horn Ambassadors are professionals and intellectuals who are not developers but are interested in our activities.
 
 ## Founders / Chairing committee
-We do have founders. We are a group of developers who met to increase our cooperation and co-learning. However, we have a chairing committee. The rule of the chairing committee is to set and protect the goals of our community.
+We do not have founders. We are a group of developers who met to increase our cooperation and learning. However, we have a chairing committee whose rule is to set and protect the goals of our community.
 
 ## Chairing Committee Selection
 a chainring committee member has to be among the top contributing members. A contribution is further defined by the HornHero section (see below) 
 
 ## Horn Advocates
-Horn Advocates are members who work closely with other members in that city or university with the aim of inviting new members.
+
+Horn Advocate is a designated member of a city and university who takes the initiatives of inviting new members to our community.
 
 ### Examples:
 
@@ -37,15 +38,16 @@ etc....
 
 ## Preferred Stack/Technology
 
-We support whatever our team members know and find useful. We are not affiliated to or biased against any large tech organization.
+We support everything our team members know and love. We are not affiliated to or biased against any large tech organization/school of thought.
 
 ## HornHero Points
-HornHero is a point system that calculates each member's developer activities. An activity should among what we consider a valuable software development practice, such as:
 
--	Stackoverflow answer
--	Blog post
--	github contribution
--	Published app
+HornHero is a point system that calculates each member's developer activities. These activities should be among what we consider a valuable software development practice, such as:
+
+-	StackOverflow answers
+-	Blog posts
+-	GitHub contributions
+-	Published apps
 -	Certifications
 -	Peers Help 
 -	Conference-meetup talks/organization 
@@ -57,13 +59,13 @@ HornHero is a point system that calculates each member's developer activities. A
 -	Tech Awards
 -	Supporting other members' HornHero Points
 
-## Annual Conferences?
+## Annual Conferences
 *Horn of Silicon Annual Conference* will be held in a different HOA country. 
 
 ## Awards
 *Horn of Silicon Distinguished Hero* is an annual price for the top 5 performing software engineers with the highest HornHero Points
 
-## Contributors?
+## Contributors
 ### Universities:
 * HOA universities that teach Computer Science or related fields
 ### Hubs / Centres:
