@@ -18,7 +18,7 @@ Any active developer who is one of the following:
 
 Horn Ambassadors are professionals and intellectuals who are not developers but like our activities and want to keep a close link with our members.
 
-## Founders / Chairing committee?
+## Founders / Chairing committee
 We do have founders. We are a group of developers who met to increase our cooperation and co-learning. However, we have a chairing committee. The rule of the chairing committee is to set and protect the goals of our community.
 
 ## Chairing Committee Selection
