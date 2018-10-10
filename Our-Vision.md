@@ -8,7 +8,7 @@ A global software developer community, based in the Horn of Africa and its diasp
 2- Participate in a set of activities that advance the careers of software developers.
 
 ## Scope
-While our network welcomes discussions on any topic, our scope is limited to only what contributes to the software development profession. Therefore, we are not actively involved in launching standups, seeking funds and similar activities. 
+While our network welcomes discussions on any topic, our scope is limited to only what contributes to the software development profession. Therefore, we are not actively involved in launching start-ups, seeking funds and similar activities. 
 
 ## Membership
 
