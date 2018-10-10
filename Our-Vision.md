@@ -35,11 +35,11 @@ Horn Advocates are local members who work closely with other members in that cit
 - Khartoum University Horn Advocate
 etc....
 
-## Our preferred Stack/Technology
+## Preferred Stack/Technology
 
 We support whatever our team members know and find useful. We are not affiliated to or biased against any large tech organization.
 
-## HornHero Levels
+## HornHero Points
 HornHero is a point system that calculates each member's developer activities. An activity should among what we consider a valuable software development practice, such as:
 
 -	Stackoverflow answer
