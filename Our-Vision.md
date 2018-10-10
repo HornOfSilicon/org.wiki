@@ -12,7 +12,7 @@ While our network welcomes discussions on any topic, our scope is limited to onl
 
 ## Membership
 
-Any active developer who is one of the following:
+Any active developer who is any of the following:
 - studied or studying computer science or related degrees
 - has an equivalent professional experience 
 - wants to pursue a career as a software developer
@@ -22,14 +22,14 @@ Any active developer who is one of the following:
 Horn Ambassadors are professionals and intellectuals who are not developers but are interested in our activities.
 
 ## Founders / Chairing committee
-We do not have founders. We are a group of developers who met to increase our cooperation and learning. However, we have a chairing committee whose rule is to set and protect the goals of our community.
+We do not have founders. We are a group of developers who met to increase our cooperation and learning. However, we have a chairing committee whose role is to set and protect the goals of our community.
 
 ## Chairing Committee Selection
 a chairing committee member has to be among the top contributing members. A contribution is further defined by the HornHero section (see below) 
 
 ## Horn Advocates
 
-A Horn Advocate is a designated member of a city and university who takes the initiatives of inviting new members to our community.
+A Horn Advocate is a designated member of a city or university who takes the initiatives of inviting new members to our community.
 
 ### Examples:
 
@@ -41,7 +41,7 @@ A Horn Advocate is a designated member of a city and university who takes the in
 
 ## Preferred Stack/Technology
 
-We support everything our team members know and love. We are not affiliated to or biased against any large tech organization/school of thought.
+We support everything our members know and love. We are not affiliated to or biased against any large tech organization/school of thought.
 
 ## HornHero Points
 
@@ -63,14 +63,14 @@ HornHero is a point system that calculates each member's developer activities. T
 -	Supporting other members' HornHero Points
 
 ## Annual Conferences
-*Horn of Silicon Annual Conference* will be held in a different HOA country. 
+*Horn of Silicon Annual Conference* will be held in a different HOA country each year. 
 
 ## Awards
-*Horn of Silicon Distinguished Hero* is an annual price for the top 5 performing software engineers with the highest HornHero Points
+*Horn of Silicon Distinguished Hero* is an annual price for the top 5 performing members with the highest HornHero Points
 
 ## Contributors
 ### Universities:
-* HOA universities that teach Computer Science or related fields
+* Any HOA universities that teach Computer Science or related fields
 ### Hubs / Centres:
 * Hargeysa Cultural Centre
 * HarHubs
