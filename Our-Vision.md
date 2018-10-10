@@ -50,15 +50,15 @@ HornHero is a point system that calculates each member's developer activities. A
 -	Peers Help 
 -	Conference-meetup talks/organization 
 -	Conference-meetup attendance
--   Workshop/heckathon attendace
--   Workshop/heckathon orgnization
+-   Workshop/hackathon attendance
+-   Workshop/hackathon organization
 -	Mentoring Sessions
 -	Peer Code Review
 -	Tech Awards
 -	Supporting other members' HornHero Points
 
 ## Annual Conferences?
-*Horn of Silicon Annual Conference* will be held in a different HOA country everywhere. 
+*Horn of Silicon Annual Conference* will be held in a different HOA country. 
 
 ## Awards
 *Horn of Silicon Distinguished Hero* is an annual price for the top 5 performing software engineers with the highest HornHero Points
