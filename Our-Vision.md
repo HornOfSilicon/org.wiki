@@ -25,7 +25,7 @@ We do have founders. We are a group of developers who met to increase our cooper
 a chainring committee member has to be among the top contributing members. A contribution is further defined by the HornHero section (see below) 
 
 ## Horn Advocates
-Horn Advocates are local members who work closely with other members in that city or university with the aim of inviting new members.
+Horn Advocates are members who work closely with other members in that city or university with the aim of inviting new members.
 
 ### Examples:
 
