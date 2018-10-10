@@ -69,12 +69,15 @@ HornHero is a point system that calculates each member's developer activities. T
 *Horn of Silicon Distinguished Hero* is an annual price for the top 5 performing members with the highest HornHero Points
 
 ## Contributors
-### Universities:
+
+Contributors are organizations that work closely with us and support our activities.
+
+#### Universities:
 * Any HOA universities that teach Computer Science or related fields
-### Hubs / Centres:
+#### Hubs / Centres:
 * Hargeysa Cultural Centre
 * HarHubs
-### Communities:
+#### Communities:
 * CodeLovers (Hargeysa)
 * Women In Tech Africa - Somaliland Chapter
 * Google Hargeysa Women TechMakers
