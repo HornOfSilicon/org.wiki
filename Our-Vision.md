@@ -62,8 +62,8 @@ HornHero is a point system that calculates each member's developer activities. T
 -	Tech Awards
 -	Supporting other members' HornHero Points
 
-## Annual Conferences
-*Horn of Silicon Annual Conference* will be held in a different HOA country each year. 
+## Conferences
+As a community, we will be working on organizing and supporting tech conferences in the region 
 
 ## Awards
 *Horn of Silicon Distinguished Hero* is an annual price for the top 5 performing members with the highest HornHero Points
